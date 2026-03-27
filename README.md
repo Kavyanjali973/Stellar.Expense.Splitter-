@@ -2,6 +2,8 @@
 
 A decentralized expense splitting application built using **Stellar Soroban smart contracts**.  
 It allows groups to track shared expenses, calculate balances automatically, and settle payments transparently on-chain.
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/a8d61d38-30d9-48b4-b04f-0227f93d7ccf" />
+
 
 ## Features
 
